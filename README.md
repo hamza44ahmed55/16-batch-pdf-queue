@@ -14,7 +14,7 @@ started again without reprinting what is done. That is the same queue a printer
 spooler is, the same one a message broker keeps, and the same one behind the
 "uploading 3 of 12" bar that carries on after one file fails.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/16-batch-pdf-queue/
 
 ## What it does
 
